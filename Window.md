@@ -13,12 +13,12 @@ import static org.lwjgl.glfw.GLFW.*; //this will import most of the things the l
 public class main {
 
 	public static void main(String[] args) {
-		Window win=new Window(1920/2, 1080/2, false);
+		Window window=new Window(1920/2, 1080/2, false);
 		
-		while(win.shouldClose()) {
-			win.drawInit(new Vector4f(0.5f,0.5f,0.5f,1));
+		while(window.shouldClose()) {
+			window.drawInit(new Vector4f(0.5f,0.5f,0.5f,1));
 			// here you render stuff
-			win.swapBuffers();
+			window.clean();
 		}
 
 	}
