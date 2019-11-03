@@ -6,6 +6,8 @@ a while loop is needed to keep the window open. it is necessary to use **window.
 ### Example of how it should look.
 
 ``` java
+import static org.lwjgl.glfw.GLFW.*; //this will import most of the things the library needs from LWJGL.
+
 public class main {
 
 	public static void main(String[] args) {
