@@ -6,7 +6,7 @@ a while loop is needed to keep the window open. it is necessary to use **window.
 ### Example of how it should look.
 
 ``` java
-public class main2 {
+public class main {
 
 	public static void main(String[] args) {
 		Window win=new Window(1920/2, 1080/2, false);
