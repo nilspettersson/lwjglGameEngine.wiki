@@ -13,10 +13,10 @@ public class main2 {
 		
 		while(win.shouldClose()) {
 			win.drawInit(new Vector4f(0.5f,0.5f,0.5f,1));
-			
+			// here you render stuff
 			win.swapBuffers();
 		}
-		
+
 	}
 
 }
